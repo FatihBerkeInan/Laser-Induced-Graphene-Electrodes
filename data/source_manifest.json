@@ -1,0 +1,37 @@
+[
+  {
+    "csv": "cv_0.5mM.csv",
+    "source_filename": "0.5 Mm, +-0.5 Volt, 1.3 Zero (axis not corrected), June20.xlsx",
+    "source_date": "2024-06-20",
+    "concentration_mM_as_filename": 0.5,
+    "processing": "Numeric columns exported unchanged; original acquisition order retained."
+  },
+  {
+    "csv": "cv_1.0mM.csv",
+    "source_filename": "1.0 Mm, +-0.5 Volt, 1.3 Zero (axis not corrected), June20.xlsx",
+    "source_date": "2024-06-20",
+    "concentration_mM_as_filename": 1.0,
+    "processing": "Numeric columns exported unchanged; original acquisition order retained."
+  },
+  {
+    "csv": "cv_2.0mM.csv",
+    "source_filename": "2.0 Mm, +-0.5 Volt, 1.3 Zero (axis not corrected), June20.xlsx",
+    "source_date": "2024-06-20",
+    "concentration_mM_as_filename": 2.0,
+    "processing": "Numeric columns exported unchanged; original acquisition order retained."
+  },
+  {
+    "csv": "cv_4.0mM.csv",
+    "source_filename": "4.0 Mm, +-0.5 Volt, 1.3 Zero (axis not corrected), June20.xlsx",
+    "source_date": "2024-06-20",
+    "concentration_mM_as_filename": 4.0,
+    "processing": "Numeric columns exported unchanged; original acquisition order retained."
+  },
+  {
+    "csv": "cv_5.0mM.csv",
+    "source_filename": "5.0 Mm, +-0.5 Volt, 1.3 Zero (axis not corrected), June20.xlsx",
+    "source_date": "2024-06-20",
+    "concentration_mM_as_filename": 5.0,
+    "processing": "Numeric columns exported unchanged; original acquisition order retained."
+  }
+]
